@@ -1,0 +1,21 @@
+{
+  "name": "wix-contacts-dashboard",
+  "version": "1.0.0",
+  "description": "A small Contacts dashboard (add, edit, delete, search, details) that talks to the Wix Contacts API with an API key kept on the server.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test",
+    "live-check": "node scripts/live-check.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "license": "MIT"
+}
